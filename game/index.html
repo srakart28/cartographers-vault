@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cartographer's Vault — an escape room in one lamplit study</title>
+<meta name="description" content="A complete offline escape room game: one Victorian cartographer's study, three locks, a clue hidden in plain sight, a dial, a keypad and an inventory of found items.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #120b06;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(ellipse 90% 70% at 50% 38%, #2e2013 0%, #1a1108 55%, #0d0704 100%);
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage {
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85), 0 0 0 2px rgba(201, 151, 63, 0.35);
+    background: #17110b;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .fallback {
+    color: #e8d5a8;
+    text-align: center;
+    padding: 2rem;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" aria-label="The Cartographer's Vault escape room game"></canvas>
+<noscript>
+  <div class="fallback">
+    <h1>The Cartographer's Vault</h1>
+    <p>This escape room needs JavaScript. Three locks, one lamplit study,
+    and every clue hidden in plain sight.</p>
+  </div>
+</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
